@@ -16,6 +16,7 @@ export const guideCategories: GuideCategory[] = [
       'how-to-compare-lcp-certified-aesthetic-clinics',
       'check-registered-medical-practitioner-malaysia',
       'skin-specialist-clinic-malaysia',
+      'skin-specialist-near-me-klang-valley',
     ],
   },
   {
@@ -35,6 +36,8 @@ export const guideCategories: GuideCategory[] = [
     description: 'Laser listings, pigmentation, acne scars, and melasma.',
     slugs: [
       'laser-treatment-malaysia',
+      'laser-hair-removal-malaysia',
+      'pico-laser-malaysia',
       'laser-treatment-hyperpigmentation',
       'acne-scar-laser-treatment',
       'melasma-treatment-malaysia',
@@ -48,8 +51,11 @@ export const guideCategories: GuideCategory[] = [
       'microneedling-treatment-malaysia',
       'chemical-peel-treatment-malaysia',
       'dermaplane-treatment',
+      'medical-facial-hydrafacial-malaysia',
       'whitehead-removal',
+      'skin-tag-removal-malaysia',
       'non-invasive-skin-tightening-treatments',
+      'hifu-treatment-malaysia',
       'face-lifting-treatment-malaysia',
     ],
   },
